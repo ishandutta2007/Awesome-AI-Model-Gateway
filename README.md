@@ -2,7 +2,7 @@
 
 # Awesome AI Model Gateway
 
-## Top AI Model Gateway & LLM Proxy Ecosystem
+## 🌐 Top AI Model Gateway & LLM Proxy Ecosystem
 
 **Curated List of SaaS AI Gateways & Open-Source LLM Routing Projects**  
 *Focused on Unified LLM APIs, Multi-Model Routing, Semantic Caching, Token Rate Limiting & AI Governance*  
@@ -16,17 +16,18 @@ This repository tracks the leading **SaaS AI gateway platforms** and **open-sour
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global AI model gateway and LLM orchestration market is estimated at **$1.5B–$2.5B+ in 2026** and growing rapidly as enterprises adopt multi-model architectures. The sector is currently **moderately fragmented**, with infrastructure giants (Cloudflare, Elastic, Kong) competing alongside specialized AI-native startups (Portkey, OpenRouter, Martian) and high-velocity open-source proxies rather than a single winner-take-all monopoly.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Company Size (Revenue / Valuation) | Pricing | Free Tier Limit |
 | :--- | :--- | :--- | :--- | :--- |
@@ -41,7 +42,7 @@ The global AI model gateway and LLM orchestration market is estimated at **$1.5B
 | **[Helicone](https://helicone.ai)** | Developer-focused LLM observability and proxy platform providing request logging, caching, rate limiting, and prompt versioning via a single header change. | `$15M+ valuation` (est.) | `$20/mo` (Pro) | Free forever up to 10,000 requests/mo |
 | **[Unify AI](https://unify.ai)** | Intelligent LLM routing and benchmarking platform that dynamically selects the optimal model and provider based on latency, cost, and quality benchmarks. | `$10M+ valuation` (est.) | `$20/mo` (Pro) | Free tier with $5 starter credits |
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[Open WebUI](https://github.com/open-webui/open-webui)** [![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
   Extensible, self-hosted AI interface and multi-model proxy supporting Ollama and OpenAI-compatible APIs with built-in RBAC and routing.
@@ -114,7 +115,7 @@ The global AI model gateway and LLM orchestration market is estimated at **$1.5B
 
 **Frameworks for building custom systems**: Combine **LiteLLM** or **Envoy AI Gateway** with **Redis (Semantic Cache)**, **LLM Guard**, and **Prometheus + Grafana** or **Langfuse** for resilient, observable, and cost-controlled AI model gateways.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -123,7 +124,7 @@ The global AI model gateway and LLM orchestration market is estimated at **$1.5B
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - AI model gateways handle sensitive prompts, API keys, and proprietary data; ensure strict compliance with data privacy standards (SOC 2, GDPR, HIPAA) and zero-data-retention policies.
