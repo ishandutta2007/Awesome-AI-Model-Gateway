@@ -141,5 +141,9 @@ Star the repo if you find it useful!
 **Made for AI engineers, platform teams, MLOps architects, and open-source developers.**  
 Let's make AI model routing more open, reliable, and cost-efficient.
 
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Model-Gateway&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Model-Gateway&type=date&legend=top-left)
+
 # Awesome-AI-Model-Gateway
 
