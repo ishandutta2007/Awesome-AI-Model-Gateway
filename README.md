@@ -145,5 +145,9 @@ Let's make AI model routing more open, reliable, and cost-efficient.
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Model-Gateway&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Model-Gateway&type=date&legend=top-left)
 
-# Awesome-AI-Model-Gateway
+## 💖 Support
+
+Thank you for exploring **Awesome AI Model Gateway**! If you found this curated list helpful, please consider **starring, forking, and sharing** the repository with your team and the broader AI engineering community.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
