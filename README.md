@@ -50,73 +50,73 @@ The global AI model gateway and LLM orchestration market is estimated at **$1.5B
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Open WebUI](https://github.com/open-webui/open-webui)** [![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
+- **[Open WebUI](https://github.com/open-webui/open-webui)** [![GitHub_Stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
   Extensible, self-hosted AI interface and multi-model proxy supporting Ollama and OpenAI-compatible APIs with built-in RBAC and routing.
 
-- **[Kong Gateway (OSS)](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+- **[Kong Gateway (OSS)](https://github.com/Kong/kong)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Cloud-native open-source API gateway featuring built-in AI proxy, AI prompt decorator, and AI rate-limiting plugins for multi-LLM orchestration.
 
-- **[LocalAI](https://github.com/mudler/LocalAI)** [![GitHub stars](https://img.shields.io/github/stars/mudler/LocalAI?style=social&color=white)](https://github.com/mudler/LocalAI/stargazers)  
+- **[LocalAI](https://github.com/mudler/LocalAI)** [![GitHub_Stars](https://img.shields.io/github/stars/mudler/LocalAI?style=social&color=white)](https://github.com/mudler/LocalAI/stargazers)  
   Open-source drop-in OpenAI API replacement acting as a local model gateway and inference engine for open-weights LLMs, embeddings, and audio models.
 
-- **[One API](https://github.com/songquanpeng/one-api)** [![GitHub stars](https://img.shields.io/github/stars/songquanpeng/one-api?style=social&color=white)](https://github.com/songquanpeng/one-api/stargazers)  
+- **[One API](https://github.com/songquanpeng/one-api)** [![GitHub_Stars](https://img.shields.io/github/stars/songquanpeng/one-api?style=social&color=white)](https://github.com/songquanpeng/one-api/stargazers)  
   Popular open-source OpenAI interface management and distribution system supporting dozens of commercial and local LLM backends with token quota controls.
 
-- **[LiteLLM](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
+- **[LiteLLM](https://github.com/BerriAI/litellm)** [![GitHub_Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
   Lightweight open-source Python SDK and proxy server that standardizes API calls across 100+ LLM providers into the OpenAI ChatCompletions format.
 
-- **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
+- **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
   Dynamic, real-time, high-performance open-source API gateway with dedicated `ai-proxy` and `ai-rate-limiting` plugins for multi-LLM traffic management.
 
-- **[OpenLLM](https://github.com/bentoml/OpenLLM)** [![GitHub stars](https://img.shields.io/github/stars/bentoml/OpenLLM?style=social&color=white)](https://github.com/bentoml/OpenLLM/stargazers)  
+- **[OpenLLM](https://github.com/bentoml/OpenLLM)** [![GitHub_Stars](https://img.shields.io/github/stars/bentoml/OpenLLM?style=social&color=white)](https://github.com/bentoml/OpenLLM/stargazers)  
   Open-source platform for running and routing open-source LLMs as OpenAI-compatible API endpoints in production.
 
-- **[Langfuse](https://github.com/langfuse/langfuse)** [![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
+- **[Langfuse](https://github.com/langfuse/langfuse)** [![GitHub_Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
   Open-source LLM engineering, observability, tracing, and prompt management platform commonly paired with AI model gateways.
 
-- **[GPTCache](https://github.com/zilliztech/GPTCache)** [![GitHub stars](https://img.shields.io/github/stars/zilliztech/GPTCache?style=social&color=white)](https://github.com/zilliztech/GPTCache/stargazers)  
+- **[GPTCache](https://github.com/zilliztech/GPTCache)** [![GitHub_Stars](https://img.shields.io/github/stars/zilliztech/GPTCache?style=social&color=white)](https://github.com/zilliztech/GPTCache/stargazers)  
   Open-source semantic caching library to reduce LLM API latency and token consumption across gateway deployments.
 
-- **[Portkey AI Gateway](https://github.com/Portkey-AI/gateway)** [![GitHub stars](https://img.shields.io/github/stars/Portkey-AI/gateway?style=social&color=white)](https://github.com/Portkey-AI/gateway/stargazers)  
+- **[Portkey AI Gateway](https://github.com/Portkey-AI/gateway)** [![GitHub_Stars](https://img.shields.io/github/stars/Portkey-AI/gateway?style=social&color=white)](https://github.com/Portkey-AI/gateway/stargazers)  
   Blazing-fast, lightweight open-source AI gateway written in TypeScript supporting universal APIs, retries, fallbacks, load balancing, and multimodal routing.
 
-- **[New API](https://github.com/Calcium-Ion/new-api)** [![GitHub stars](https://img.shields.io/github/stars/Calcium-Ion/new-api?style=social&color=white)](https://github.com/Calcium-Ion/new-api/stargazers)  
+- **[New API](https://github.com/Calcium-Ion/new-api)** [![GitHub_Stars](https://img.shields.io/github/stars/Calcium-Ion/new-api?style=social&color=white)](https://github.com/Calcium-Ion/new-api/stargazers)  
   Next-generation open-source AI model interface and asset distribution gateway forked from One API, adding enhanced routing, billing, and model support.
 
-- **[Solo.io Gloo](https://github.com/solo-io/gloo)** [![GitHub stars](https://img.shields.io/github/stars/solo-io/gloo?style=social&color=white)](https://github.com/solo-io/gloo/stargazers)  
+- **[Solo.io Gloo](https://github.com/solo-io/gloo)** [![GitHub_Stars](https://img.shields.io/github/stars/solo-io/gloo?style=social&color=white)](https://github.com/solo-io/gloo/stargazers)  
   Envoy-based open-source cloud-native API and AI gateway supporting LLM provider failover, prompt guards, and semantic caching in Kubernetes environments.
 
-- **[Higress](https://github.com/alibaba/higress)** [![GitHub stars](https://img.shields.io/github/stars/alibaba/higress?style=social&color=white)](https://github.com/alibaba/higress/stargazers)  
+- **[Higress](https://github.com/alibaba/higress)** [![GitHub_Stars](https://img.shields.io/github/stars/alibaba/higress?style=social&color=white)](https://github.com/alibaba/higress/stargazers)  
   Cloud-native open-source API and AI gateway powered by Istio and Envoy, featuring native multi-model routing, token rate limiting, and AI security plugins.
 
-- **[RouteLLM](https://github.com/lm-sys/RouteLLM)** [![GitHub stars](https://img.shields.io/github/stars/lm-sys/RouteLLM?style=social&color=white)](https://github.com/lm-sys/RouteLLM/stargazers)  
+- **[RouteLLM](https://github.com/lm-sys/RouteLLM)** [![GitHub_Stars](https://img.shields.io/github/stars/lm-sys/RouteLLM?style=social&color=white)](https://github.com/lm-sys/RouteLLM/stargazers)  
   Open-source framework from LMSYS for training and serving cost-effective LLM routers that dynamically dispatch queries between strong and weak models.
 
-- **[TensorZero](https://github.com/tensorzero/tensorzero)** [![GitHub stars](https://img.shields.io/github/stars/tensorzero/tensorzero?style=social&color=white)](https://github.com/tensorzero/tensorzero/stargazers)  
+- **[TensorZero](https://github.com/tensorzero/tensorzero)** [![GitHub_Stars](https://img.shields.io/github/stars/tensorzero/tensorzero?style=social&color=white)](https://github.com/tensorzero/tensorzero/stargazers)  
   High-performance open-source LLM gateway, observability, and experimentation stack written in Rust for production-grade inference routing and A/B testing.
 
-- **[Helicone OSS](https://github.com/Helicone/helicone)** [![GitHub stars](https://img.shields.io/github/stars/Helicone/helicone?style=social&color=white)](https://github.com/Helicone/helicone/stargazers)  
+- **[Helicone OSS](https://github.com/Helicone/helicone)** [![GitHub_Stars](https://img.shields.io/github/stars/Helicone/helicone?style=social&color=white)](https://github.com/Helicone/helicone/stargazers)  
   Open-source LLM observability and proxy platform enabling self-hosted request logging, custom rate limits, caching, and cost analytics.
 
-- **[Semantic Router](https://github.com/aurelio-labs/semantic-router)** [![GitHub stars](https://img.shields.io/github/stars/aurelio-labs/semantic-router?style=social&color=white)](https://github.com/aurelio-labs/semantic-router/stargazers)  
+- **[Semantic Router](https://github.com/aurelio-labs/semantic-router)** [![GitHub_Stars](https://img.shields.io/github/stars/aurelio-labs/semantic-router?style=social&color=white)](https://github.com/aurelio-labs/semantic-router/stargazers)  
   Superfast open-source decision-making layer for LLMs and agents using semantic vector space rather than slow LLM generation to route requests.
 
-- **[LLM Guard](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+- **[LLM Guard](https://github.com/protectai/llm-guard)** [![GitHub_Stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
   Open-source input/output sanitization, PII redaction, and prompt injection protection toolkit designed to run alongside AI gateways.
 
-- **[BricksLLM](https://github.com/bricks-cloud/BricksLLM)** [![GitHub stars](https://img.shields.io/github/stars/bricks-cloud/BricksLLM?style=social&color=white)](https://github.com/bricks-cloud/BricksLLM/stargazers)  
+- **[BricksLLM](https://github.com/bricks-cloud/BricksLLM)** [![GitHub_Stars](https://img.shields.io/github/stars/bricks-cloud/BricksLLM?style=social&color=white)](https://github.com/bricks-cloud/BricksLLM/stargazers)  
   Cloud-native open-source AI gateway written in Go offering fine-grained rate limits, cost limits, user-level API keys, and Prometheus metrics.
 
-- **[Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white)](https://github.com/envoyproxy/ai-gateway/stargazers)  
+- **[Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white)](https://github.com/envoyproxy/ai-gateway/stargazers)  
   Official open-source Envoy Proxy extension built on Kubernetes Gateway API for enterprise-grade GenAI traffic routing, token rate limiting, and upstream failover.
 
-- **[KubeAI](https://github.com/substratusai/kubeai)** [![GitHub stars](https://img.shields.io/github/stars/substratusai/kubeai?style=social&color=white)](https://github.com/substratusai/kubeai/stargazers)  
+- **[KubeAI](https://github.com/substratusai/kubeai)** [![GitHub_Stars](https://img.shields.io/github/stars/substratusai/kubeai?style=social&color=white)](https://github.com/substratusai/kubeai/stargazers)  
   Open-source Kubernetes-native AI inference operator and OpenAI-compatible model gateway with scale-to-zero and multi-model routing capabilities.
 
-- **[Bifrost](https://github.com/maximhq/bifrost)** [![GitHub stars](https://img.shields.io/github/stars/maximhq/bifrost?style=social&color=white)](https://github.com/maximhq/bifrost/stargazers)  
+- **[Bifrost](https://github.com/maximhq/bifrost)** [![GitHub_Stars](https://img.shields.io/github/stars/maximhq/bifrost?style=social&color=white)](https://github.com/maximhq/bifrost/stargazers)  
   Ultra-low-latency open-source AI gateway built in Go featuring automatic failovers, adaptive load balancing, semantic caching, and MCP tool integration.
 
-- **[vLLM Production Stack](https://github.com/vllm-project/production-stack)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/production-stack?style=social&color=white)](https://github.com/vllm-project/production-stack/stargazers)  
+- **[vLLM Production Stack](https://github.com/vllm-project/production-stack)** [![GitHub_Stars](https://img.shields.io/github/stars/vllm-project/production-stack?style=social&color=white)](https://github.com/vllm-project/production-stack/stargazers)  
   KV-cache-aware routing and load balancing stack across distributed vLLM inference clusters.
 
 **Frameworks for building custom systems**: Combine **LiteLLM** or **Envoy AI Gateway** with **Redis (Semantic Cache)**, **LLM Guard**, and **Prometheus + Grafana** or **Langfuse** for resilient, observable, and cost-controlled AI model gateways.
