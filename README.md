@@ -1,12 +1,12 @@
-# Awesome-AI-Model-Gateway
+# Awesome AI Model Gateway
 
-## Top AI Model Gateway Ecosystem
+## Top AI Model Gateway & LLM Proxy Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on LLM Routing, Unified API Interfaces, Load Balancing, Rate Limiting & AI Governance*  
+**Curated List of SaaS AI Gateways & Open-Source LLM Routing Projects**  
+*Focused on Unified LLM APIs, Multi-Model Routing, Semantic Caching, Token Rate Limiting & AI Governance*  
 **Last updated: December 2026**
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Model Gateways**. These tools provide unified API endpoints, intelligent request routing, semantic caching, rate limiting, fallback orchestration, cost tracking, and security guardrails across multiple foundational model providers and self-hosted LLMs.
+This repository tracks the leading **SaaS AI gateway platforms** and **open-source LLM proxy projects** for production AI infrastructure. These tools provide unified OpenAI-compatible API endpoints, intelligent request routing, semantic caching, token rate limiting, automatic provider fallbacks, cost attribution, and security guardrails across commercial foundation models and self-hosted LLMs.
 
 **Examples** include Elastic AI Gateway, Portkey, LiteLLM Proxy, OpenRouter, Cloudflare AI Gateway, Kong AI Gateway, Martian, TrueFoundry, Helicone, and Unify AI (the category leaders). 
 
