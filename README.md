@@ -1,3 +1,5 @@
+![Awesome AI Model Gateway Banner](assets/banner.svg)
+
 # Awesome AI Model Gateway
 
 ## Top AI Model Gateway & LLM Proxy Ecosystem
