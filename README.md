@@ -22,35 +22,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Elastic AI Gateway](https://elastic.co)**  
-  Enterprise-grade AI gateway integrated with Elasticsearch for unified LLM access, governance, and observability.
-
-- **[Portkey](https://portkey.ai)**  
-  Full-stack AI gateway and observability suite offering automatic fallbacks, load balancing, semantic caching, and guardrails across 200+ LLMs.
-
-- **[LiteLLM Proxy (Hosted)](https://litellm.ai)**  
-  Managed LLM proxy service translating inputs and outputs across 100+ model providers into an OpenAI-compatible format with spend tracking.
-
-- **[OpenRouter](https://openrouter.ai)**  
-  Unified API aggregator providing single-endpoint access, automatic provider failover, and dynamic pricing optimization across commercial and open-weights models.
-
-- **[Cloudflare AI Gateway](https://cloudflare.com)**  
-  Edge-based AI proxy offering request caching, rate limiting, analytics, and multi-provider routing on Cloudflare's global network.
-
-- **[Kong AI Gateway (Konnect)](https://konghq.com)**  
-  Cloud-native API and AI gateway built on Kong Enterprise providing no-code AI plugins, prompt engineering, and centralized credential management.
-
-- **[Martian](https://withmartian.com)**  
-  Dynamic model router that analyzes prompt complexity in real time to route requests to the most cost-effective and performant LLM.
-
-- **[TrueFoundry](https://truefoundry.com)**  
-  Enterprise AI deployment and gateway platform featuring unified LLM routing, RBAC, token quotas, and low-latency inference management.
-
-- **[Helicone](https://helicone.ai)**  
-  Developer-focused LLM observability and proxy platform providing request logging, caching, rate limiting, and prompt versioning via a single header change.
-
-- **[Unify AI](https://unify.ai)**  
-  Intelligent LLM routing and benchmarking platform that dynamically selects the optimal model and provider based on latency, cost, and quality benchmarks.
+| Product | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Elastic AI Gateway](https://elastic.co)** | Enterprise-grade AI gateway integrated with Elasticsearch for unified LLM access, governance, and observability. | `$95/mo` (Elastic Cloud Standard) | 14-day free trial, full Elastic Cloud features, no CC required |
+| **[Portkey](https://portkey.ai)** | Full-stack AI gateway and observability suite offering automatic fallbacks, load balancing, semantic caching, and guardrails across 200+ LLMs. | `$49/mo` (Team) | Free forever up to 10,000 requests/mo, 1 seat |
+| **[LiteLLM Proxy (Hosted)](https://litellm.ai)** | Managed LLM proxy service translating inputs and outputs across 100+ model providers into an OpenAI-compatible format with spend tracking. | `$250/mo` (Managed Proxy) | 14-day free trial, managed proxy & spend tracking |
+| **[OpenRouter](https://openrouter.ai)** | Unified API aggregator providing single-endpoint access, automatic provider failover, and dynamic pricing optimization across commercial and open-weights models. | `$5` min credit (5% platform fee) | Free forever with rate-limited access to free open-weights models |
+| **[Cloudflare AI Gateway](https://cloudflare.com)** | Edge-based AI proxy offering request caching, rate limiting, analytics, and multi-provider routing on Cloudflare's global network. | `$5/mo` (Workers Paid) | Free forever up to 100,000 requests/day |
+| **[Kong AI Gateway (Konnect)](https://konghq.com)** | Cloud-native API and AI gateway built on Kong Enterprise providing no-code AI plugins, prompt engineering, and centralized credential management. | `$250/mo` (Konnect Plus) | Free forever for 1 control plane & 1M API requests/mo |
+| **[Martian](https://withmartian.com)** | Dynamic model router that analyzes prompt complexity in real time to route requests to the most cost-effective and performant LLM. | `$20/mo` (Pro) | Free tier with $5 starter credits |
+| **[TrueFoundry](https://truefoundry.com)** | Enterprise AI deployment and gateway platform featuring unified LLM routing, RBAC, token quotas, and low-latency inference management. | `$499/mo` (Growth) | 14-day free trial, full platform & LLM gateway access |
+| **[Helicone](https://helicone.ai)** | Developer-focused LLM observability and proxy platform providing request logging, caching, rate limiting, and prompt versioning via a single header change. | `$20/mo` (Pro) | Free forever up to 10,000 requests/mo |
+| **[Unify AI](https://unify.ai)** | Intelligent LLM routing and benchmarking platform that dynamically selects the optimal model and provider based on latency, cost, and quality benchmarks. | `$20/mo` (Pro) | Free tier with $5 starter credits |
 
 ## Open-Source GitHub Projects
 
