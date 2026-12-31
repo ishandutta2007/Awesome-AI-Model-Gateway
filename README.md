@@ -20,6 +20,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
+## Sector Overview & Market Dynamics
+
+The global AI model gateway and LLM orchestration market is estimated at **$1.5B–$2.5B+ in 2026** and growing rapidly as enterprises adopt multi-model architectures. The sector is currently **moderately fragmented**, with infrastructure giants (Cloudflare, Elastic, Kong) competing alongside specialized AI-native startups (Portkey, OpenRouter, Martian) and high-velocity open-source proxies rather than a single winner-take-all monopoly.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Company Size (Revenue / Valuation) | Pricing | Free Tier Limit |
